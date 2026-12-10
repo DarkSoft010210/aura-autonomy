@@ -1,0 +1,19 @@
+{
+  "author": {
+    "name": "Антон"
+  },
+  "description": "Adaptive initiative, economical planning, evidence-based verification and safe autonomous execution for ChatGPT and Codex.",
+  "interface": {
+    "capabilities": [],
+    "category": "Other",
+    "defaultPrompt": null,
+    "developerName": "Антон",
+    "displayName": "aura-autonomy",
+    "longDescription": "Adaptive initiative, economical planning, evidence-based verification and safe autonomous execution for ChatGPT and Codex.",
+    "shortDescription": "Adaptive initiative, economical planning, evidence-based verification and safe autonomous execution for ChatGPT and Codex."
+  },
+  "keywords": [],
+  "name": "aura-autonomy",
+  "skills": "./skills",
+  "version": "0.4.0-rc.5"
+}
